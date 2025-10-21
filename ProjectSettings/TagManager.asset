@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Enemy
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - None
+  - Water
+  - UI
+  - Ground
+  - Player
+  - Enemy
+  - Object_Pickedup
+  - TriggerByPlayer
+  - SkillObject_Sword
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Background
+    uniqueID: 2503415403
+    locked: 0
+  - name: Ground
+    uniqueID: 685989519
+    locked: 0
+  - name: Chest
+    uniqueID: 3880708831
+    locked: 0
+  - name: Enemy
+    uniqueID: 1078529759
+    locked: 0
+  - name: Player
+    uniqueID: 1553430007
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default

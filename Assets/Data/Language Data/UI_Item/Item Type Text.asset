@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53f2ddc7389183c45879ad26cf09972f, type: 3}
+  m_Name: Item Type Text
+  m_EditorClassIdentifier: Assembly-CSharp::ItemTypeText_DataSO
+  Material: {fileID: 11400000, guid: 9943cca05f434f84c9e7d453c5bfe2c7, type: 2}
+  Weapon: {fileID: 11400000, guid: 5df67e4513a2eca40937b9b95c374104, type: 2}
+  Armor: {fileID: 11400000, guid: 6fac09d8ff1b42948a96f5426aec28a8, type: 2}
+  Trinket: {fileID: 11400000, guid: 152a5153fea5e9544adfc6a7d97697d9, type: 2}
+  Consumable: {fileID: 11400000, guid: 9ae3a14696a02d54cbc464c64e81595a, type: 2}

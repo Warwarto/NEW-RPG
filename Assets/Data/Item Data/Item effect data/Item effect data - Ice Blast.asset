@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5da0745da38b61e4f8e04a787c9e0ea4, type: 3}
+  m_Name: Item effect data - Ice Blast
+  m_EditorClassIdentifier: 
+  description: {fileID: 11400000, guid: b55d0ac1c8e9bd84fae8cad3a28bce0f, type: 2}
+  effectData:
+    chillDuration: 3
+    chillSlowMultiplier: 0.7
+    burnDuration: 0
+    burnDamage: 0
+    shockDuration: 0
+    shockDamage: 0
+    shockCharge: 0
+  iceDamage: 40
+  whatIsEnemy:
+    serializedVersion: 2
+    m_Bits: 256
+  healthPercentTrigger: 0.15
+  cooldown: 40
+  iceBlastVfx: {fileID: 4692268617209493452, guid: d4d436a28d883614a9f21e131524b5e4, type: 3}
+  onHitVfx: {fileID: 6249589694745447010, guid: 8ffecc5f1da5af6438109b30e0434eef, type: 3}

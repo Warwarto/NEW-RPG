@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d9a6594a9cdefc4e8b20689fdefdae5, type: 3}
+  m_Name: Skill data - ChainSaw
+  m_EditorClassIdentifier: 
+  displayName: {fileID: 11400000, guid: 63f2963f9c350c644a90f2316a748d24, type: 2}
+  description: {fileID: 11400000, guid: 6a8531d6ac75a7241a3bf35e07243ecc, type: 2}
+  icon: {fileID: 3103148247459426045, guid: a25df86f8532605468de11a26faf5faa, type: 3}
+  unlockedByDefault: 0
+  cost: 1
+  skillType: 3
+  upgradeData:
+    upgradeType: 8
+    cooldown: 0
+    damageScaleData:
+      phyiscal: 1
+      elemental: 1
+      chillDuration: 3
+      chillSlowMultiplier: 0.2
+      burnDuration: 3
+      burnDamageScale: 1
+      shockDuration: 3
+      shockDamageScale: 1
+      shockCharge: 0.4

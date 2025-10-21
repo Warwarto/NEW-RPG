@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f8d8c9076fda3a47bd985f9fb6eaddd, type: 3}
+  m_Name: Equipment data - Iron ring
+  m_EditorClassIdentifier: 
+  saveID: b5fb045059efefe44aed820cc42d121d
+  itemName: {fileID: 11400000, guid: 1bfee972e186f34469c61445a1b0a985, type: 2}
+  itemIcon: {fileID: 6242831123289951215, guid: 64d2640663b59294195b721063ea968f, type: 3}
+  itemType: 3
+  maxStackSize: 1
+  itemEffect: {fileID: 0}
+  modifiers:
+  - statType: 1
+    value: 1

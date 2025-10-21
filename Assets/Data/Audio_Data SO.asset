@@ -1,0 +1,180 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9c84c2cd142cbc419f29a5d4b6010f5, type: 3}
+  m_Name: Audio_Data SO
+  m_EditorClassIdentifier: 
+  player:
+  - audioName: player_walk
+    clips:
+    - {fileID: 8300000, guid: eee88aaf9d4b9fb4c8d8f6ecc7a65eae, type: 3}
+    - {fileID: 8300000, guid: 4fe619859c928014981acc2179c21eee, type: 3}
+    - {fileID: 8300000, guid: fd4018854cf612f469167fe8b8137909, type: 3}
+    volume: 0.7
+  - audioName: player_dash
+    clips:
+    - {fileID: 8300000, guid: 6576ed653fa159e45b329101f4a61169, type: 3}
+    - {fileID: 8300000, guid: 3498d6debff70514fb5b0ba5b28d4c1d, type: 3}
+    volume: 0.7
+  - audioName: player_jump
+    clips:
+    - {fileID: 8300000, guid: 1fdf4ebb01f85574886b5ff106ca7dad, type: 3}
+    - {fileID: 8300000, guid: 5877548d84db5564da0effd74d950824, type: 3}
+    - {fileID: 8300000, guid: 616c156d702cad64a96c0571f1ee4fd0, type: 3}
+    volume: 1
+  - audioName: player_landing
+    clips:
+    - {fileID: 8300000, guid: f13d2a59c5f1d0c48a0de54a8bb70a5f, type: 3}
+    - {fileID: 8300000, guid: 2f63a03892e7af4458cb6781add39fa6, type: 3}
+    volume: 0.5
+  - audioName: player_attackHit
+    clips:
+    - {fileID: 8300000, guid: 3d64298cb211ab94f935b1274555410c, type: 3}
+    - {fileID: 8300000, guid: 974ab0e6c23c866438d0f0262d8cce1e, type: 3}
+    - {fileID: 8300000, guid: 0e39a171efa060f48a6341e5174ee7fb, type: 3}
+    volume: 1
+  - audioName: player_attackMiss
+    clips:
+    - {fileID: 8300000, guid: 203f01e3fcc05804b8378b4ac25a314b, type: 3}
+    - {fileID: 8300000, guid: f6228db54f0d7b4489bb3f7380709c2b, type: 3}
+    - {fileID: 8300000, guid: 9f35cb824a6f9c04fbf3caf5c70a44fa, type: 3}
+    volume: 1
+  - audioName: player_counterAttack
+    clips:
+    - {fileID: 8300000, guid: 00262abd203693241ad7687c1c713e44, type: 3}
+    volume: 0.5
+  - audioName: player_countered
+    clips:
+    - {fileID: 8300000, guid: 4bf9cba5a17d58c46be5115076838397, type: 3}
+    volume: 1
+  - audioName: player_damage
+    clips:
+    - {fileID: 8300000, guid: 5218db1ee9efec141a012ed037721ca1, type: 3}
+    - {fileID: 8300000, guid: d67fd77439f597f448f50ac8d1294352, type: 3}
+    - {fileID: 8300000, guid: daa010b5f4a231b468c33372108fde14, type: 3}
+    volume: 1
+  - audioName: player_death
+    clips:
+    - {fileID: 8300000, guid: 162b4df1b1c45524dbaa4758ec5916cb, type: 3}
+    volume: 1
+  - audioName: player_charge
+    clips:
+    - {fileID: 8300000, guid: 9375c2818ae49b74597ff2123aa9dd39, type: 3}
+    - {fileID: 8300000, guid: c66382a4dfff6834b878cd9be082c74a, type: 3}
+    volume: 1
+  - audioName: player_slowlyCharge
+    clips:
+    - {fileID: 8300000, guid: d4248433b48d94b48b3d7df865380efe, type: 3}
+    - {fileID: 8300000, guid: dd1db15e328a9554b9f8e59687c07d3d, type: 3}
+    volume: 1
+  UI:
+  - audioName: button_click
+    clips:
+    - {fileID: 8300000, guid: a592e26da0a39474cb4cae7f39e2f461, type: 3}
+    volume: 1
+  mainMenu:
+  - audioName: BGM_mainMenu
+    clips:
+    - {fileID: 8300000, guid: 1e0342c48f3c4c144a9f3e8919c213c7, type: 3}
+    volume: 1
+  level:
+  - audioName: BGM_battle
+    clips:
+    - {fileID: 8300000, guid: 740ab407c9c33fe438e9836a449cc1ba, type: 3}
+    volume: 1
+  skeleton:
+  - audioName: skeleton_walk
+    clips:
+    - {fileID: 8300000, guid: eee88aaf9d4b9fb4c8d8f6ecc7a65eae, type: 3}
+    - {fileID: 8300000, guid: 4fe619859c928014981acc2179c21eee, type: 3}
+    volume: 1
+  - audioName: skeleton_attack
+    clips:
+    - {fileID: 8300000, guid: c9319967c3e25b34598c53c8e24be8c2, type: 3}
+    volume: 1
+  - audioName: skeleton_damage
+    clips:
+    - {fileID: 8300000, guid: 998b0e4c23074104f8a21e77d9bcf64d, type: 3}
+    - {fileID: 8300000, guid: 58d82af3ea3840f46b16583a94420784, type: 3}
+    - {fileID: 8300000, guid: a8e6e72ba688b8b4db94b98617b723d4, type: 3}
+    volume: 1
+  - audioName: skeleton_death
+    clips:
+    - {fileID: 8300000, guid: 7150e3522dd635448b1415a5ce2e5d26, type: 3}
+    volume: 1
+  - audioName: skeleton_stunned
+    clips:
+    - {fileID: 8300000, guid: 78c8b6d3640158a4db723ea4816476b5, type: 3}
+    volume: 1
+  blueWitch:
+  - audioName: blueWitch_appear
+    clips:
+    - {fileID: 8300000, guid: 68f0d4ce8f34e4443a09a8e1c1db2e19, type: 3}
+    volume: 1
+  - audioName: blueWitch_attack
+    clips:
+    - {fileID: 8300000, guid: b0f3bfcfc05525248a0c9c5bf28e4911, type: 3}
+    volume: 1
+  - audioName: blueWitch_hatFly
+    clips:
+    - {fileID: 8300000, guid: d4248433b48d94b48b3d7df865380efe, type: 3}
+    - {fileID: 8300000, guid: dd1db15e328a9554b9f8e59687c07d3d, type: 3}
+    volume: 1
+  - audioName: blueWitch_transformHat
+    clips:
+    - {fileID: 8300000, guid: 8e55245cdf77ab94d9a164708099e5c1, type: 3}
+    volume: 1
+  - audioName: blueWitch_sleep
+    clips:
+    - {fileID: 8300000, guid: f396a03f7560ccd4fb72f1c657fa376b, type: 3}
+    volume: 1
+  - audioName: blueWitch_summon
+    clips:
+    - {fileID: 8300000, guid: 6ba7f62084d118f428d1b3340bc8a1ee, type: 3}
+    volume: 1
+  - audioName: blueWitch_hide
+    clips:
+    - {fileID: 8300000, guid: dfd784efd55f31c4294b0cc62450b8db, type: 3}
+    volume: 1
+  hat:
+  - audioName: hat_shoot
+    clips:
+    - {fileID: 8300000, guid: 0bac7f8cb62403b4f8da230954973f08, type: 3}
+    volume: 1
+  - audioName: hat_aiming
+    clips:
+    - {fileID: 8300000, guid: c28299fa5eccb864b88cb076d748e9cd, type: 3}
+    volume: 0.5
+  - audioName: hat_hitted
+    clips:
+    - {fileID: 8300000, guid: 6656db3744013834cbc773dd9449490a, type: 3}
+    volume: 1
+  - audioName: hat_reset
+    clips:
+    - {fileID: 8300000, guid: 68f0d4ce8f34e4443a09a8e1c1db2e19, type: 3}
+    volume: 0.7
+  objects:
+  - audioName: equip
+    clips:
+    - {fileID: 8300000, guid: 36a1f29c4a18a5148b8fd2017980bce6, type: 3}
+    volume: 1
+  - audioName: unequip
+    clips:
+    - {fileID: 8300000, guid: bd7194fa0e63c7e4a97bed59bbc5b824, type: 3}
+    volume: 1
+  - audioName: useItem
+    clips:
+    - {fileID: 8300000, guid: 374df3d8bc73f99438c0a49f322fe3ad, type: 3}
+    volume: 1
+  - audioName: notEnough
+    clips:
+    - {fileID: 8300000, guid: 2abbe768c773f6942ac95c1f7e14dd82, type: 3}
+    volume: 1

@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6178ddc9b4ac09249ad5ed4f795d588c, type: 3}
+  m_Name: Stat Text
+  m_EditorClassIdentifier: Assembly-CSharp::StatText_DataSO
+  MaxHealth: {fileID: 11400000, guid: d5c336f429f3a084d978db8c4fc6dd4b, type: 2}
+  HealthRegeneration: {fileID: 11400000, guid: e2db243448fef354091f1ff2a3581cc2, type: 2}
+  Strength: {fileID: 11400000, guid: 24292495ba025d144857d62a41f955cc, type: 2}
+  Agility: {fileID: 11400000, guid: 356b1f1a9ea36fb46ae4b4f1c05eb988, type: 2}
+  Intelligence: {fileID: 11400000, guid: d7d0a34aa31ef7945ab0a227e217a10e, type: 2}
+  Vitality: {fileID: 11400000, guid: 0ba9088a5380b03478c155f261c2db6e, type: 2}
+  AttackSpeed: {fileID: 11400000, guid: a5b6bfc6b3abe604eb8d31abee1f152b, type: 2}
+  PhysicalDamage: {fileID: 11400000, guid: 5720abc5a0873a5489617c9c1522fc1c, type: 2}
+  CriticalChance: {fileID: 11400000, guid: acfa151f397e3bb4a91c7c34e848abb6, type: 2}
+  CriticalPower: {fileID: 11400000, guid: 10aea85fd80ab0d41ad56f9bd7e7650e, type: 2}
+  ArmorReduction: {fileID: 11400000, guid: 3a76dcccd6812534aac3f1bed9387d38, type: 2}
+  FireDamage: {fileID: 11400000, guid: a75b298aeb7dee848aebb5b4dc81c17e, type: 2}
+  IceDamage: {fileID: 11400000, guid: cc6bc4dd78d197645a3d99374560ed61, type: 2}
+  LightningDamage: {fileID: 11400000, guid: c43f66d41e64553448e3e070a4b33e44, type: 2}
+  Armor: {fileID: 11400000, guid: 8cc3a239d68563445926a053a46ea105, type: 2}
+  Evasion: {fileID: 11400000, guid: 36bcd31ceb093204cb27b7eee246f8cf, type: 2}
+  IceResistance: {fileID: 11400000, guid: 75ddf3cd948ba7444ae5ebb5bf25028f, type: 2}
+  FireResistance: {fileID: 11400000, guid: c73a9832928c610448c79f39263d59b5, type: 2}
+  LightningResistance: {fileID: 11400000, guid: 8a37f118b09d7764abf82b11ff258b80, type: 2}
+  MaxHealthDes: {fileID: 11400000, guid: 055783e653594c444a602c89c4f60203, type: 2}
+  HealthRegenerationDes: {fileID: 11400000, guid: f44fd142362c5994cbc96a848d2fd6ae, type: 2}
+  StrengthDes: {fileID: 11400000, guid: cf657f1c7fa69bf4ab348b37eff00fca, type: 2}
+  AgilityDes: {fileID: 11400000, guid: abd5c197eefd250428f2eb6a6929acf2, type: 2}
+  IntelligenceDes: {fileID: 11400000, guid: ea32ef05dccda114d85ac5c363d7e22c, type: 2}
+  VitalityDes: {fileID: 11400000, guid: dd409683466aa3d40ac7be3c74b3e935, type: 2}
+  AttackSpeedDes: {fileID: 11400000, guid: 35c963b51fea06f46bdec1e892eb18af, type: 2}
+  PhysicalDamageDes: {fileID: 11400000, guid: e23d409ef3e318545812f1bf42ee860e, type: 2}
+  CriticalChanceDes: {fileID: 11400000, guid: a9ea08ed10a662f45a3f3a0ce0164a0f, type: 2}
+  CriticalPowerDes: {fileID: 11400000, guid: a752fbac2a73e50428ff2e142eb6a01e, type: 2}
+  ArmorReductionDes: {fileID: 11400000, guid: 81c1e0cc78ade3e4aa2c91e557e2f682, type: 2}
+  FireDamageDes: {fileID: 11400000, guid: 459149aadc4b68b41a978f5dda616f93, type: 2}
+  IceDamageDes: {fileID: 11400000, guid: 5fd2c92f400b30a468a63f3480e5be11, type: 2}
+  LightningDamageDes: {fileID: 11400000, guid: 451c69ed6ae814e4ba26a30860f25e7d, type: 2}
+  ArmorDes: {fileID: 11400000, guid: 22f0fde76b7b9c447a33aae52b0b2442, type: 2}
+  EvasionDes: {fileID: 11400000, guid: 8563590c8c6aa914b86152f85b5f4cb7, type: 2}
+  IceResistanceDes: {fileID: 11400000, guid: 21f8cc3b76c1af642af054846b6316ae, type: 2}
+  FireResistanceDes: {fileID: 11400000, guid: bcd2a445a1f5d4a40b66040281fc7846, type: 2}
+  LightningResistanceDes: {fileID: 11400000, guid: 7a3a8fb1f00c5c44684e6eba8ce211d2, type: 2}

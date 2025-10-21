@@ -1,0 +1,19 @@
+using System;
+using UnityEngine;
+
+
+[Serializable]
+public class Stat_OffenseGroup
+{
+    public Stat attackSpeed;
+
+    public Stat physicalDamage;
+    public Stat critPower;
+    public Stat critChance;
+    public Stat armorReduction;
+
+    public ElementType element;
+    public Stat fireDamage;
+    public Stat iceDamage;
+    public Stat lightningDamage;
+}
